@@ -1,4 +1,5 @@
 package terraform
 
-default deny = []
-message = "Always passed policy for auto testing"
+            deny["Area fly fine sort answer reduce top source."] {
+                true
+            }
